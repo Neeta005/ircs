@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --red: #C41E3A;
+  --navy: #1A2B5E;
+  --navy-light: #EEF1FA;
+  --gold: #D4A017;
+  --gold-light: #FDF8EC;
+  --green: #1A7A4A;
+  --green-light: #EAF7F0;
+  --bg: #F4F5FA;
+  --border: #E2E5ED;
+  --text: #0F172A;
+  --muted: #64748B;
+
+  --background: #FFFFFF;
+  --foreground: var(--text);
+  --card: #FFFFFF;
+  --card-foreground: var(--text);
+  --popover: #FFFFFF;
+  --popover-foreground: var(--text);
+  --primary: var(--red);
+  --primary-foreground: #FFFFFF;
+  --secondary: var(--navy-light);
+  --secondary-foreground: var(--navy);
+  --muted: #F4F5FA;
+  --muted-foreground: var(--muted);
+  --accent: var(--gold);
+  --accent-foreground: #FFFFFF;
+  --destructive: #DC2626;
+  --destructive-foreground: #FFFFFF;
+  --border-color: var(--border);
+  --input: #FFFFFF;
+  --ring: var(--red);
+  --radius: 0.75rem;
+}
+
+@layer base {
+  body {
+    @apply bg-[#F4F5FA] text-[#0F172A] font-sans;
+  }
+}
+
+@keyframes scanLine {
+  0% {
+    top: 0;
+  }
+  100% {
+    top: 100%;
+  }
+}
